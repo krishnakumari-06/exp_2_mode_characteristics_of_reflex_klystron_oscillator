@@ -1,4 +1,4 @@
-# exp_2_mode_characteristics_of_reflex_klystron_oscillator
+ # exp_2_mode_characteristics_of_reflex_klystron_oscillator
 
 # Experiment 2 — Mode Characteristics of Reflex Klystron
 ---
@@ -69,11 +69,9 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/c02c405c-a15d-4ef5-8ff8-4016bd6d8baa" />
+<img width="1170" height="1600" alt="image" src="https://github.com/user-attachments/assets/726de1b2-3b97-4ef2-862e-bf447ab4db73" />
 
-## Graph
-
-*(Include your own graph relevant to the experiment.)*
 
 ## Precautions
 
@@ -90,4 +88,5 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Conclusion
 
-*(Write your own.)*
+The mode characteristics of the Reflex Klystron were studied successfully. The variation of output power with repeller voltage was observed, and the different modes of oscillation were identified. The experiment verified the principle of velocity modulation and electron bunching used for microwave generation.
+
