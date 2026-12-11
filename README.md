@@ -69,10 +69,9 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Observation
 
-<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/c02c405c-a15d-4ef5-8ff8-4016bd6d8baa" />
+ <img width="1600" height="1220" alt="image" src="https://github.com/user-attachments/assets/f00ecabb-8c87-45c7-88e4-d23808329c3f" />
+
 <img width="1170" height="1600" alt="image" src="https://github.com/user-attachments/assets/726de1b2-3b97-4ef2-862e-bf447ab4db73" />
-
-
 ## Precautions
 
 1. Check the connections before switching on the kit.
